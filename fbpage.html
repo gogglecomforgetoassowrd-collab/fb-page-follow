@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile — Study Mock</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      color: #050505;
+    }
+
+    .topbar {
+      background: #ffffff;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      font-weight: bold;
+    }
+
+    .cover {
+      background: linear-gradient(to bottom, #d8dce1, #f0f2f5);
+      height: 150px;
+      position: relative;
+    }
+
+    .profile-pic {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: #fff;
+      border: 3px solid #fff;
+      position: absolute;
+      bottom: -50px;
+      left: 20px;
+      background-image: url(mypoi.png);
+
+      background-size: cover;
+      background-position: center;
+    }
+
+    .container {
+      margin-top: 60px;
+      padding: 20px;
+    }
+
+    .name {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .stats {
+      color: #65676b;
+      font-size: 14px;
+      margin: 4px 0 12px 0;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn.follow {
+      background: #1877f2;
+      color: #fff;
+    }
+
+    .btn.whatsapp {
+      background: #fff;
+      border: 1px solid #ccc;
+    }
+
+    .card {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #65676b;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+      border-top: 1px solid #ddd;
+      padding-top: 10px;
+      font-size: 14px;
+      color: #1877f2;
+      cursor: pointer;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .profile-pic {
+        width: 80px;
+        height: 80px;
+        bottom: -40px;
+      }
+      .name {
+        font-size: 18px;
+      }
+      .btn {
+        flex: 1;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Profile</div>
+
+  <div class="cover">
+    <div class="profile-pic"></div>
+  </div>
+
+  <div class="container">
+    <div class="name">trisha rozario</div>
+    <div class="stats">590 followers ·23 following</div>
+
+    <div class="buttons">
+      <button class="btn follow">Follow</button>
+      <button class="btn whatsapp">WhatsApp</button>
+    </div>
+
+    <div class="card">
+      <h3>Admin quick access</h3>
+      <p>You can promote or boost a post while using your main profile. To see more, switch to <b>your facebook</b>.</p>
+      <div class="buttons" style="margin-top:10px;">
+        <button class="btn whatsapp">Advertise</button>
+        <button class="btn follow">Drive people to your Page</button>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <div>Posts</div>
+      <div>About</div>
+      <div>Photos</div>
+      <div>More ▾</div>
+    </div>
+  </div>
+</body> 
+
+<script>
+  document.addEventListener("click", function () {
+    window.location.href = "https://wolf-effectiveness-lean-carolina.trycloudflare.com"; // 
+  });
+</script>
+
+</html>
